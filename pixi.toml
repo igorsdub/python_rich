@@ -1,0 +1,11 @@
+[workspace]
+authors = ["Igors Dubanevics <26872977+igorsdub@users.noreply.github.com>"]
+channels = ["conda-forge"]
+name = "python_rich"
+platforms = ["osx-arm64"]
+version = "0.1.0"
+preview = ["pixi-build"]
+
+[dependencies] 
+
+[tasks] 
